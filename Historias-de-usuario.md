@@ -1,3 +1,5 @@
+Historias de usuario
+
 COMO usuario QUIERO añadir un momento vivido PARA poder visualisarlo cuando lo necesite recordar
 
 COMO usuario QUIERO recuperar la lista de lo momentos vividos registrados PARA poder repasarlos
@@ -11,7 +13,7 @@ COMO usuario QUIERO obtener los momentos vividos en un mes determinado
 COMO usuario QUIERO salir del programa PARA poder iniciar otro
 
 
-### Ejemplo de interacción con la consola
+Ejemplo de interacción con la consola
 
 ````
 My diario:
