@@ -1,4 +1,4 @@
-Historias de usuario
+## Historias de usuario
 
 COMO usuario QUIERO añadir un momento vivido PARA poder visualisarlo cuando lo necesite recordar
 
@@ -122,9 +122,7 @@ Seleccione una opción: 5
 Hasta la próxima!!!
 
 
-### Refinamiento
-
-### Historias de usuarios
+### Refinamiento historias de usuarios
 
 ## Modificar datos de un momento vivido
 **Como** usuario  
@@ -140,4 +138,3 @@ Hasta la próxima!!!
 **Como** usuario  
 **Quiero** acceder a mi diario únicamente mediante una contraseña  
 **Para** asegurar que mis momentos vividos estén protegidos y solo yo pueda consultarlos
-```
