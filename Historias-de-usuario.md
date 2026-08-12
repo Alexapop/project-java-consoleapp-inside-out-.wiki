@@ -13,9 +13,9 @@ COMO usuario QUIERO obtener los momentos vividos en un mes determinado
 COMO usuario QUIERO salir del programa PARA poder iniciar otro
 
 
-Ejemplo de interacción con la consola
+## Ejemplo de interacción con la consola
 
-````
+```
 My diario:
 1. Añadir momento
 2. Ver todos los momentos disponibles
@@ -122,19 +122,20 @@ Seleccione una opción: 5
 Hasta la próxima!!!
 
 
-### Refinamiento historias de usuarios
+```
+## Refinamiento historias de usuarios
 
-## Modificar datos de un momento vivido
+Modificar datos de un momento vivido
 **Como** usuario  
 **Quiero** modificar cualquier dato de un momento vivido (título, descripción, emoción o fecha del momento)  
 **Para** mantener mi diario actualizado cuando necesite corregir o ampliar información
 
-## Generar un archivo de momentos vividos en formato CSV
+ Generar un archivo de momentos vividos en formato CSV
 **Como** usuario  
 **Quiero** generar la lista completa de momentos vividos en un archivo CSV  
 **Para** guardar, compartir o analizar mis recuerdos fuera de la aplicación
 
-## Acceso protegido por contraseña
+Acceso protegido por contraseña
 **Como** usuario  
 **Quiero** acceder a mi diario únicamente mediante una contraseña  
 **Para** asegurar que mis momentos vividos estén protegidos y solo yo pueda consultarlos
