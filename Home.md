@@ -6,6 +6,8 @@ Welcome to the project-java-consoleapp-inside-out- wiki!
 
 [Historias de usuario](https://github.com/Alexapop/project-java-consoleapp-inside-out-/wiki/Historias-de-usuario)
 
+[Arquitectura](https://github.com/Alexapop/project-java-consoleapp-inside-out-/wiki/Arquitectura)
+
 [Diagramas](https://github.com/Alexapop/project-java-consoleapp-inside-out-/wiki/Diagramas)
 
 [Tests](https://github.com/Alexapop/project-java-consoleapp-inside-out-/wiki/Tests)
