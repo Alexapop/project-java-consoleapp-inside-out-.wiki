@@ -1,9 +1,11 @@
 ## 1. Añadir un momento vivido
 
-**Historia de usuario**
 **Como** usuario
+
 **Quiero** añadir un momento vivido
+
 **Para** poder visualizarlo cuando necesite recordarlo.
+
 
 ### Criterios de aceptación
 
@@ -41,9 +43,10 @@
 
 ## 2. Recuperar la lista de momentos vividos
 
-**Historia de usuario**
 **Como** usuario
+
 **Quiero** recuperar la lista de los momentos vividos registrados
+
 **Para** poder repasarlos.
 
 ### Criterios de aceptación
@@ -67,9 +70,10 @@
 
 ## 3. Suprimir un momento vivido
 
-**Historia de usuario**
 **Como** usuario
+
 **Quiero** suprimir un momento vivido
+
 **Para** evitar duplicados y mantener la lista de momentos organizada.
 
 ### Criterios de aceptación
@@ -96,9 +100,11 @@
 
 ## 4. Obtener momentos vividos según su emoción
 
-**Historia de usuario**
+
 **Como** usuario
+
 **Quiero** obtener los momentos vividos según su emoción
+
 **Para** poder visualizarlos.
 
 ### Criterios de aceptación
@@ -129,9 +135,11 @@
 
 ## 5. Obtener los momentos vividos en un mes determinado
 
-**Historia de usuario**
+
 **Como** usuario
+
 **Quiero** obtener los momentos vividos en un mes determinado
+
 **Para** poder consultar los recuerdos de ese periodo.
 
 ### Criterios de aceptación
@@ -162,9 +170,11 @@
 
 ## 6. Salir del programa
 
-**Historia de usuario**
+
 **Como** usuario
+
 **Quiero** salir del programa
+
 **Para** poder iniciar otro.
 
 ### Criterios de aceptación
@@ -187,9 +197,11 @@
 
 ## 7. Modificar datos de un momento vivido
 
-**Historia de usuario**
+
 **Como** usuario
+
 **Quiero** modificar cualquier dato de un momento vivido, como título, descripción, emoción o fecha del momento
+
 **Para** mantener mi diario actualizado cuando necesite corregir o ampliar información.
 
 ### Criterios de aceptación
@@ -234,9 +246,11 @@
 
 ## 8. Generar un archivo de momentos vividos en formato CSV
 
-**Historia de usuario**
+
 **Como** usuario
+
 **Quiero** generar la lista completa de momentos vividos en un archivo CSV
+
 **Para** guardar, compartir o analizar mis recuerdos fuera de la aplicación.
 
 ### Criterios de aceptación
@@ -277,9 +291,10 @@
 
 ## 9. Acceso protegido por contraseña
 
-**Historia de usuario**
 **Como** usuario
+
 **Quiero** acceder a mi diario únicamente mediante una contraseña
+
 **Para** asegurar que mis momentos vividos estén protegidos y solo yo pueda consultarlos.
 
 ### Criterios de aceptación
