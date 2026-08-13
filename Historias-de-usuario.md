@@ -1,5 +1,3 @@
-## Historias de usuario
-
 ## 1. Añadir un momento vivido
 
 **Historia de usuario**
