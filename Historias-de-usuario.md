@@ -1,7 +1,5 @@
 ## Historias de usuario
 
-# Criterios de aceptación — Mi Diario
-
 ## 1. Añadir un momento vivido
 
 **Historia de usuario**
