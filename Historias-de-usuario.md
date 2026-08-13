@@ -10,8 +10,11 @@
 ### Criterios de aceptación
 
 **CA1 — Añadir un momento correctamente**
+
 **Dado** que el usuario ha accedido correctamente a la aplicación
+
 **Y** se encuentra en el menú principal
+
 **Cuando** selecciona la opción de añadir un momento
 **Y** introduce un título válido
 **Y** introduce una fecha válida para el momento vivido
