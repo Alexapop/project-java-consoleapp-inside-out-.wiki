@@ -77,5 +77,5 @@ El flujo previsto para una operación es el siguiente:
 - `Presentation` depende de los casos de uso de Application.
 - `Application` depende de las entidades y de las interfaces de repositorio de Domain.
 - `Infrastructure` implementa las interfaces de repositorio definidas en Domain.
-- ´Domain` no depende de ninguna otra capa del proyecto.
+- `Domain` no depende de ninguna otra capa del proyecto.
 De esta forma, la capa Domain permanece independiente de la consola, del sistema de almacenamiento y de cualquier otro detalle técnico. Esto permite modificar la presentación o la persistencia sin afectar a las reglas principales del negocio.
