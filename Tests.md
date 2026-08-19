@@ -1,6 +1,6 @@
 The project includes tests to verify the main application behaviour, including domain entities, use cases, repository operations, and console interactions.
 The tests are written with JUnit 5 and executed with Maven. JaCoCo is used to measure code coverage.
-Test results
+Test results: 
 - Total tests: 17
 - Failures: 0
 - Errors: 0
