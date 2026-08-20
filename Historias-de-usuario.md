@@ -41,6 +41,13 @@
 > **Cuando** selecciona una emoción<br>
 > **Entonces** únicamente se deben aceptar las emociones: Alegría, Tristeza, Ira, Asco, Miedo, Ansiedad, Envidia, Vergüenza, Aburrimiento o Nostalgia.<br>
 
+
+#### CA5 — Descripción obligatoria
+
+> **Dado** que el usuario está creando un momento<br>
+> **Cuando** deja la descripción vacía<br>
+> **Entonces** el sistema no debe guardar el momento<br>
+> **Y** debe informar al usuario de que la descripción es obligatoria.<br>
 ---
 
 ## 2. Recuperar la lista de momentos vividos
@@ -129,13 +136,6 @@
 > **Dado** que no existe ningún momento asociado a la emoción seleccionada<br>
 > **Cuando** el usuario realiza el filtro<br>
 > **Entonces** el sistema debe informar de que no se han encontrado momentos para esa emoción.<br>
-
-#### CA4 — Emoción inválida
-
-> **Dado** que el usuario está seleccionando una emoción<br>
-> **Cuando** introduce una opción que no corresponde a ninguna de las emociones disponibles<br>
-> **Entonces** el sistema debe informar de que la opción no es válida<br>
-> **Y** solicitar nuevamente una emoción válida.<br>
 
 ---
 
@@ -296,12 +296,6 @@
 > **Cuando** el usuario intenta generar el archivo CSV<br>
 > **Entonces** el sistema debe informar de que no existen momentos para exportar<br>
 > **Y** no debe producir ningún error.<br>
-
-#### CA6 — Error durante la creación del archivo
-
-> **Dado** que ocurre un problema durante la creación o escritura del archivo<br>
-> **Cuando** el sistema no puede completar la exportación<br>
-> **Entonces** debe informar al usuario de que no se ha podido generar el archivo CSV.<br>
 
 ---
 
