@@ -4,7 +4,7 @@ Test results:
 - Total tests: 17
 - Failures: 0
 - Errors: 0
-- Instruction coverage: 71%
+- Instruction coverage: 72%
 - Build status: BUILD SUCCESS
 The tests cover operations such as
 :
